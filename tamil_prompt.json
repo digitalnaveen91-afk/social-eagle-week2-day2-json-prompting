@@ -1,0 +1,41 @@
+
+{
+  "project": "Old Madras Historical Image",
+  "subject": "A historically authentic street scene of Old Madras in the 1940s",
+  "setting": {
+    "place": "George Town, Parrys Corner, Madras",
+    "era": "1940s, British India",
+    "time_of_day": "Early morning"
+  },
+  "lighting": "Soft natural morning sunlight",
+  "camera": {
+    "shot": "Close-up shot",
+    "lens": "35mm",
+    "angle": "Eye-level",
+    "composition": "Deep street perspective"
+  },
+  "palette": [
+    "Warm sepia",
+    "Faded earthy brown",
+    "Muted cream",
+    "Dusty terracotta"
+  ],
+  "style": "Ultra-realistic historical documentary photography, authentic 1940s Madras atmosphere",
+  "aspect_ratio": "16:9",
+  "avoid": [
+    "Modern buildings",
+    "Modern cars",
+    "Smartphones",
+    "LED signboards",
+    "Modern fashion",
+    "Futuristic elements",
+    "Cartoon style",
+    "Text",
+    "Watermarks"
+  ],
+  "motion": {
+    "subject_motion": "People walking naturally through the Old Madras market, tram moving slowly along the street, vendors working",
+    "camera_move": "Slow cinematic forward tracking shot",
+    "duration_seconds": 5
+  }
+}
